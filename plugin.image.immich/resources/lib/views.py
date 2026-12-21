@@ -359,7 +359,7 @@ def tags(**_):
 
 
 def memories(**_):
-    today = datetime.now().strftime("%Y-%m-%dT00:00:00.000Z")
+    today = datetime.now().strftime("%Y-%m-%d")
     items = []
     for m in api().memories(for_date=today):
         assets = m.get("assets") or []

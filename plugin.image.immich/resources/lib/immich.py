@@ -163,7 +163,7 @@ class Immich:
     def folder(self, path):
         return self._req("GET", "/view/folder", params={"path": path}) or []
 
-    def partners(self, direction="shared-with-me"):
+    def partners(self, direction="shared-with"):
         return self._req("GET", "/partners", params={"direction": direction}) or []
 
 
